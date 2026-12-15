@@ -1,0 +1,1474 @@
+[
+    {
+        "characterIndex": 1,
+        "characterName": "Moon Knight",
+        "characterVariant": "Modern",
+        "characterHealth": 230,
+        "characterComplexity": 2,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Crescent Dart",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Evade",
+                        "power":
+                        [
+                            {
+                                "type": "keyword",
+                                "target": "self",
+                                "status": "Elusive"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Lunar Protector",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Evade",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Protect",
+                        "strength": 616,
+                        "target": "ally",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense"
+            },
+            {
+                "abilityName": "Khonshu’s Guardian",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Immunity",
+                        "target": "self",
+                        "status": "Control"
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On ally attacked",
+                        "condition": "with Protect",
+                        "power":
+                        [
+                            {
+                                "type": "counter",
+                                "strength": 50
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On ally attacked",
+                        "condition": "with Protect",
+                        "power":
+                        [
+                            {
+                                "type": "cooldownReduction",
+                                "condition": "Fist of Khonshu",
+                                "target": "self",
+                                "strength": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Fist of Khonshu",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Evade",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 100,
+                                "status": "Stun",
+                                "strength": 616,
+                                "target": "enemy",
+                                "duration": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 70,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Mooncopter Barrage",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Evade",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 4,
+                "abilityDamage": 80,
+                "abilityType": "Attack"
+            }
+        ],
+        "characterTags":
+        [
+            "Tank",
+            "Champion",
+            "Protector",
+            "Vanguard",
+            "Evade",
+            "Protect"
+        ],
+        "characterColor": "lightgrey"
+    },
+    {
+        "characterIndex": 2,
+        "characterName": "Gamora",
+        "characterVariant": "Classic",
+        "characterHealth": 230,
+        "characterComplexity": 2,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Pommel Smash",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Intensify",
+                        "strength": 5,
+                        "target": "self",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 40,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Deadliest Woman in the Galaxy",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "While self has Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "boost",
+                                "strength": 50,
+                                "status": "status chance"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "While self has Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "ignore",
+                                "target": "self",
+                                "status": "Counter"
+                            },
+                            {
+                                "type": "ignore",
+                                "target": "self",
+                                "status": "Evade"
+                            },
+                            {
+                                "type": "ignore",
+                                "target": "self",
+                                "status": "targeting effects"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "While self has Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "applyWith",
+                                "target": "self",
+                                "status": "Bleed",
+                                "condition": "Effect"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Lethal Technique",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Bleed",
+                        "strength": 25,
+                        "target": "enemy",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 40,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Bladed Finesse",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Extend",
+                        "strength": 1,
+                        "target": "enemy",
+                        "duration": 1,
+                        "condition": "Bleed"
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 40,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Assassinate",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Exploit",
+                        "target": "enemy",
+                        "strength": 616,
+                        "status": "Bleed",
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "target": "self",
+                                "strength": 25
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 80,
+                "abilityType": "Attack"
+            }
+        ],
+        "characterTags":
+        [
+            "Damage",
+            "Duelist",
+            "Bleed",
+            "Intensify"
+        ],
+        "characterColor": "darkgreen"
+    },
+    {
+        "characterIndex": 4,
+        "characterName": "Iron Man",
+        "characterVariant": "Classic",
+        "characterHealth": 230,
+        "characterComplexity": 1,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Repulsor Blast",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Extend",
+                        "strength": 1,
+                        "target": "self",
+                        "duration": 1,
+                        "condition": "Intensify"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 30,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Power Boost",
+                "abilityPowers":
+                [
+                    {
+                        "type": "healthLoss",
+                        "target": "self",
+                        "strength": 30
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Intensify",
+                        "strength": 30,
+                        "target": "self",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Buff"
+            },
+            {
+                "abilityName": "Recharge",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Intensify",
+                        "strength": 10,
+                        "target": "self",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Extend",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 616,
+                        "condition": "Intensify"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Amplify",
+                        "strength": 10,
+                        "target": "self",
+                        "duration": 616,
+                        "condition": "Intensify"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Utility"
+            },
+            {
+                "abilityName": "Arc Reactor",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "When losing a buff",
+                        "condition": "Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Intensify Effect",
+                                "strength": 1,
+                                "target": "self",
+                                "duration": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Unibeam",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 1,
+                        "status": "Intensify",
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "strength": 1,
+                                "target": "self",
+                                "status": "Intensify"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 100,
+                "abilityType": "Attack"
+            }
+        ],
+        "characterTags":
+        [
+            "Damage",
+            "Assassin",
+            "Intensify"
+        ],
+        "characterColor": "darkred"
+    },
+    {
+        "characterIndex": 18,
+        "characterName": "Spider-Man",
+        "characterVariant": "Peter Parker",
+        "characterHealth": 220,
+        "characterComplexity": 2,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Web Swing",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Evade",
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "target": "self",
+                                "strength": 15
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 30,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Distracting Quip",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Inescapable"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Debuff"
+            },
+            {
+                "abilityName": "Spider Sense",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "When targeted by enemy",
+                        "condition": "if ability is AoE",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Evade",
+                                "strength": 616,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On turn end",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Evade",
+                                "strength": 616,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Web Barrage",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 70,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Great Responsibility",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On turn start",
+                        "condition": "if self has Evade",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Taunt",
+                                "strength": 616,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "When attacked",
+                        "condition": "if self has Taunt",
+                        "power":
+                        [
+                            {
+                                "type": "counter",
+                                "target": "enemy",
+                                "power":
+                                [
+                                    {
+                                        "type": "apply",
+                                        "chance": 616,
+                                        "status": "Daze",
+                                        "strength": 616,
+                                        "target": "enemy",
+                                        "duration": 1
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            }
+        ],
+        "characterTags":
+        [
+            "Tank",
+            "Vanguard",
+            "Daze",
+            "Evade",
+            "Taunt"
+        ],
+        "characterColor": "blue"
+    },
+    {
+        "characterIndex": 26,
+        "characterName": "MODOK",
+        "characterVariant": "Classic",
+        "characterHealth": 100,
+        "characterComplexity": 1,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Brain Blast",
+                "abilityPowers":
+                [
+                    {
+                        "type": "ignore",
+                        "target": "self",
+                        "status": "targeting effects"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "any static debuff",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1,
+                        "condition": "excluding Stun"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Mental Focus",
+                "abilityPowers":
+                [
+                    {
+                        "type": "empower",
+                        "status": "Brain Blast",
+                        "target": "self",
+                        "power":
+                        [
+                            {
+                                "type": "Chain",
+                                "target": "self",
+                                "strength": 1
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Utility"
+            },
+            {
+                "abilityName": "AIM Overlord",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Summon",
+                        "target": "self",
+                        "status": "AIM Rocket Trooper"
+                    },
+                    {
+                        "type": "Summon",
+                        "target": "self",
+                        "status": "AIM Crushbot"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Utility"
+            },
+            {
+                "abilityName": "Organic Computer",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "While self has Barrier",
+                        "power":
+                        [
+                            {
+                                "type": "boost",
+                                "power":
+                                [
+                                    {
+                                        "type": "Immunity",
+                                        "target": "self",
+                                        "status": "Debuffs"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Doomsday Chair",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On fight start",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Barrier",
+                                "strength": 100,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            }
+        ],
+        "characterTags":
+        [
+            "Support",
+            "Disruptor",
+            "Summoner",
+            "Barrier"
+        ],
+        "characterColor": "darkpurple"
+    },
+    {
+        "characterIndex": -2,
+        "characterName": "AIM Rocket Trooper",
+        "characterVariant": "Summon",
+        "characterHealth": 50,
+        "characterComplexity": 0,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "RPG",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Chain",
+                        "target": "self",
+                        "strength": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "random static debuff",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 10,
+                "abilityType": "Attack"
+            }
+        ],
+        "characterTags":
+        [
+            "Summon",
+            "Disruptor"
+        ],
+        "characterColor": "darkpurple"
+    },
+    {
+        "characterIndex": -3,
+        "characterName": "AIM Crushbot",
+        "characterVariant": "Summon",
+        "characterHealth": 50,
+        "characterComplexity": 0,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Crush",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Extend",
+                        "strength": 1,
+                        "target": "enemy",
+                        "duration": 1,
+                        "condition": "static debuff excluding Stun"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 20,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Metal Body",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "Immunity",
+                        "target": "self",
+                        "status": "Bleed"
+                    },
+                    {
+                        "type": "Resilience",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Wither"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            }
+        ],
+        "characterTags":
+        [
+            "Summon",
+            "Overseer"
+        ],
+        "characterColor": "darkpurple"
+    },
+    {
+        "characterIndex": 29,
+        "characterName": "Dr. Strange",
+        "characterVariant": "Classic",
+        "characterHealth": 220,
+        "characterComplexity": 1,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Bolt of Balthakk",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Prowess",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Tenacity",
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "strength": 0.5,
+                                "target": "self",
+                                "status": "Tenacity"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Eye of Agamotto",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Unbound"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Purify",
+                        "strength": 616,
+                        "target": "self or ally",
+                        "duration": 1,
+                        "condition": "Sunder"
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Utility"
+            },
+            {
+                "abilityName": "Seven Rings of Raggadorr",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Tenacity",
+                        "strength": 30,
+                        "target": "self or ally",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense"
+            },
+            {
+                "abilityName": "Shield of the Seraphim",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Channeled"
+                    },
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "AoE"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Tenacity",
+                        "strength": 30,
+                        "target": "self or ally",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense"
+            },
+            {
+                "abilityName": "Sorcerer Supreme",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Unbound"
+                    },
+                    {
+                        "type": "cooldownReduction",
+                        "condition": "all",
+                        "target": "self",
+                        "strength": 1
+                    }
+                ],
+                "abilityCooldown": 4,
+                "abilityDamage": 0,
+                "abilityType": "Utility"
+            }
+        ],
+        "characterTags":
+        [
+            "Support",
+            "Warden",
+            "Tenacity"
+        ],
+        "characterColor": "lightblue"
+    },
+    {
+        "characterIndex": 31,
+        "characterName": "Hulk",
+        "characterVariant": "Classic",
+        "characterHealth": 250,
+        "characterComplexity": 1,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Pummel",
+                "abilityPowers":
+                [
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 35,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Hulk Smash",
+                "abilityPowers":
+                [
+                    {
+                        "type": "healthLoss",
+                        "target": "self",
+                        "strength": 40
+                    }
+                ],
+                "abilityCooldown": 2,
+                "abilityDamage": 55,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Furious Roar",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Taunt",
+                        "strength": 616,
+                        "target": "self",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 3,
+                "abilityDamage": 0,
+                "abilityType": "Defense"
+            },
+            {
+                "abilityName": "Rage",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Persistent"
+                    },
+                    {
+                        "type": "Immunity",
+                        "target": "self",
+                        "status": "Terror"
+                    },
+                    {
+                        "type": "Immunity",
+                        "target": "self",
+                        "status": "Wither"
+                    },
+                    {
+                        "type": "Defiance",
+                        "strength": 40,
+                        "power":
+                        [
+                            {
+                                "type": "Might",
+                                "target": "self",
+                                "strength": 5
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Strongest There Is",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Defiance",
+                        "strength": 200,
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "target": "self",
+                                "strength": 200
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 85,
+                "abilityType": "Attack"
+            }
+        ],
+        "characterTags":
+        [
+            "Damage",
+            "Assassin",
+            "Survivor"
+        ],
+        "characterColor": "green"
+    },
+    {
+        "characterIndex": 33,
+        "characterName": "Deadpool",
+        "characterVariant": "Classic",
+        "characterHealth": 220,
+        "characterComplexity": 1,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Bang Bang",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Chain",
+                        "target": "self",
+                        "strength": 1
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 15,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Hack and Slash",
+                "abilityPowers":
+                [
+                    {
+                        "type": "healthLoss",
+                        "target": "self",
+                        "strength": 75
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Bleed",
+                        "strength": 25,
+                        "target": "enemy",
+                        "duration": 3
+                    }
+                ],
+                "abilityCooldown": 4,
+                "abilityDamage": 25,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "World’s Best Healing Factor",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On turn start",
+                        "power":
+                        [
+                            {
+                                "type": "apply",
+                                "chance": 616,
+                                "status": "Mend",
+                                "strength": 25,
+                                "target": "self",
+                                "duration": 616
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Resilience",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Bleed"
+                    },
+                    {
+                        "type": "Resilience",
+                        "target": "self",
+                        "strength": 616,
+                        "status": "Wither"
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Merc for Money",
+                "abilityPowers":
+                [
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On attack",
+                        "condition": "enemy has Bleed",
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "target": "self",
+                                "strength": 15
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On attack",
+                        "condition": "enemy is Summon",
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "target": "self",
+                                "strength": 15
+                            }
+                        ]
+                    },
+                    {
+                        "type": "passive",
+                        "target": "self",
+                        "status": "On kill",
+                        "power":
+                        [
+                            {
+                                "type": "cooldownReduction",
+                                "condition": "all",
+                                "target": "self",
+                                "strength": 616
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Passive"
+            },
+            {
+                "abilityName": "Awesome Finisher",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Inescapable"
+                    },
+                    {
+                        "type": "Condemn",
+                        "strength": 50,
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "target": "self",
+                                "strength": 10
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 4,
+                "abilityDamage": 80,
+                "abilityType": "Attack"
+            }
+        ],
+        "characterTags":
+        [
+            "Damage",
+            "Duelist",
+            "Finisher",
+            "Bleed"
+        ],
+        "characterColor": "lightred"
+    },
+    {
+        "characterIndex": 34,
+        "characterName": "Red Skull",
+        "characterVariant": "Classic",
+        "characterHealth": 230,
+        "characterComplexity": 2,
+        "characterReleased": "2.0",
+        "characterAbilities":
+        [
+            {
+                "abilityName": "Aimed Shot",
+                "abilityPowers":
+                [
+                    {
+                        "type": "Exploit",
+                        "target": "enemy",
+                        "strength": 1,
+                        "status": "static debuffs",
+                        "power":
+                        [
+                            {
+                                "type": "damageBoost",
+                                "target": "self",
+                                "strength": 5
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 30,
+                "abilityType": "Attack"
+            },
+            {
+                "abilityName": "Dust of Death",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Disorient",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 2
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 2
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Debuff"
+            },
+            {
+                "abilityName": "Master Tactician",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Burden",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 3
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Burden",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 3
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 100,
+                        "status": "Burden",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 3
+                    }
+                ],
+                "abilityCooldown": 0,
+                "abilityDamage": 0,
+                "abilityType": "Debuff"
+            },
+            {
+                "abilityName": "Storm Assault",
+                "abilityPowers":
+                [
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Marked",
+                        "strength": 0,
+                        "target": "enemy",
+                        "duration": 2
+                    },
+                    {
+                        "type": "Exploit",
+                        "target": "enemy",
+                        "strength": 1,
+                        "status": "static debuffs",
+                        "power":
+                        [
+                            {
+                                "type": "applyWith",
+                                "target": "self",
+                                "status": "Marked",
+                                "condition": "+5 strength"
+                            }
+                        ]
+                    }
+                ],
+                "abilityCooldown": 2,
+                "abilityDamage": 0,
+                "abilityType": "Debuff"
+            },
+            {
+                "abilityName": "Cosmic Cube Unleashed",
+                "abilityPowers":
+                [
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "Channeled"
+                    },
+                    {
+                        "type": "ignore",
+                        "target": "self",
+                        "status": "Evade"
+                    },
+                    {
+                        "type": "keyword",
+                        "target": "self",
+                        "status": "AoE"
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Daze",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Disorient",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    },
+                    {
+                        "type": "apply",
+                        "chance": 616,
+                        "status": "Disorient",
+                        "strength": 616,
+                        "target": "enemy",
+                        "duration": 1
+                    }
+                ],
+                "abilityCooldown": 5,
+                "abilityDamage": 0,
+                "abilityType": "Debuff"
+            }
+        ],
+        "characterTags":
+        [
+            "Support",
+            "Disruptor",
+            "Burden",
+            "Daze",
+            "Disorient",
+            "Marked"
+        ],
+        "characterColor": "darkred"
+    }
+]
