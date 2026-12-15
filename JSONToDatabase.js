@@ -54,7 +54,7 @@ async function update(versionNumber) //version number is a string
 			characterComplexity: {type: Number, min: 0, max: 3},
 			characterReleased: {type: String, enum: valid.updates, required: true},
 			characterAbilities: {type: [abilitySchema], required: true},
-			characterColor: {type: String}, //optional; implement if I have time
+			characterColor: {type: String}, 
 			characterBio: {type: String}, //optional; implement if I have time
 			characterTags: {type: [String], enum: [...valid.roleTags, ...valid.powerTags], required: true}
 		}
