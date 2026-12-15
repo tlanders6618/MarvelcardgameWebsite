@@ -18,7 +18,7 @@ let fullCards=undefined;
 
 
 //comment out the below line once transitioning to Render
-require("dotenv").config({ path: path.resolve(__dirname, "mongoStuff/mongo.env") });
+//require("dotenv").config({ path: path.resolve(__dirname, "mongoStuff/mongo.env") });
 const readerConnection=process.env.MONGOREADER;
 
 /* Creates displayCards mappings  */
