@@ -8,7 +8,7 @@ const router=express.Router();
 const mongoose=require("mongoose");
 
 //global vars
-const portNumber=61616;
+const portNumber=process.env.PORT || 61616;
 /* 
 displayCards will be a map of (int index, string html), holding the HTML required to 
 display each character on the site's main page 
