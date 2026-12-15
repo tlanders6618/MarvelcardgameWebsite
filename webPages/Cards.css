@@ -1,0 +1,298 @@
+*
+{
+	box-sizing: border-box;
+	font-family: serif;
+	
+	/* Neutral colors */
+	--white: white;
+	--offwhite: #e8e8e8;
+	--lightblack: #13131a; 
+	--lightgrey: #8c8c8c;
+	
+	/* Primary colors */
+	--lightred: #db0000;
+	--red: #8d021f;
+	--darkred: #660000;
+	--lightblue: #45818e;
+	--blue: #0b5394;
+	--green: #03A300;
+	--darkgreen: #203e13;
+	
+	/* Secondary colors */
+	--darkpurple: #351c75;
+	
+	
+	/* Variables */
+	--topBar: var(--red);
+	--background: var(--offwhite);
+}
+
+/*
+	Locking body and html height to 100% and hiding overflow, 
+	then giving contentPane no definite height or height limits, and also automatic y overflow
+	allows the window to stay fixed, while the contentPane gets a scroll bar when needed.
+	
+	This fixes the problem of that ugly white strip appearing on the screen's edge
+	when I scroll too far up or down.
+	
+*/
+
+html
+{
+	/* HTML takes up entire viewport */
+	width: 100%;
+	height: 100%;
+	min-height: 100%; 
+	font-size: 1.25vw; 
+	margin: 0;
+	padding: 0;
+
+	overflow: hidden;
+}
+
+body
+{
+	/* Body takes up 100% of HTML space */
+	width: 100%;
+	height: 100%;
+	display: flex; /* Allows body to be resized */
+	flex-direction: column;
+	margin: 0;
+	padding: 0;	
+
+	overflow: hidden;
+}
+
+#contentPane
+{
+	display: grid;
+	grid-template-columns: repeat(6, 1fr); 
+	grid-template-rows: auto;
+	grid-auto-rows: auto;
+	row-gap: 2%;
+	column-gap: 1%;
+	flex: 1; 
+	text-align: center; /* Needed so error message displays in middle of screen */
+
+	width: 100%;
+	padding: 2.5%;
+	background-color: var(--background);
+
+	overflow-y: auto;
+}
+
+#topBar
+{
+	display: flex;
+	flex-direction: row;
+	height: 10%;
+	background-color: var(--topBar);
+	font-size: 1.5rem;
+	color: white;
+	
+	padding-left: 1rem;
+	padding-right: 1rem;
+	padding-top: 0.5rem;
+	padding-bottom: 0.5rem;
+}
+
+#title
+{
+	display: flex;
+	flex: 1;
+	align-items: center;	
+	justify-content: left;
+}
+
+#homeLink:hover /* Must distinguish between super long title div and the actual text of the title */
+{
+	cursor: pointer;
+}
+
+#topBarSpacer
+{
+	display: flex;
+	flex-direction: row;
+	flex: 0.5;
+	align-items: center;
+	justify-content: right;
+	height: 90%;
+	/*background-color: white;*/
+}
+
+#topBarSpacer > button:hover
+{
+	cursor: pointer;	
+}
+
+#topBarSpacer > button:onclick
+{
+	transform: scale(0.8);	
+}
+
+#musicButton
+{
+	display: flex;
+	flex: 0.25;
+	height: 80%;
+	width: 50%;
+	margin-right: 5%;
+	
+	background-color: var(--background);
+	align-items: center; /* aligns via cross axis; since parent is row, this is vertical */
+	justify-content: center; /* aligns via main axis; since parent is row, this is horizontal */
+	
+	border-style: solid;
+	border-width: 0.05rem;
+	border-radius: 0rem;
+	border-color: black;
+}
+
+#searchBar
+{
+	display: flex;
+	flex: 1;
+	height: 80%;
+	outline: none; /* no ugly blue highlight when in focus */
+	
+	background-color: var(--background);
+	border-style: solid;
+	border-width: 0.05rem;
+	border-radius: 0rem;
+	border-color: black;
+}
+
+#filterButton /* button */
+{
+	display: flex;
+	flex: 0.25;
+	height: 80%;
+	width: 50%;
+	margin-left: 5%;
+	
+	background-color: var(--background);
+	align-items: center; /* aligns via cross axis; since parent is row, this is vertical */
+	justify-content: center; /* aligns via main axis; since parent is row, this is horizontal */
+	
+	border-style: solid;
+	border-width: 0.05rem;
+	border-radius: 0rem;
+	border-color: black;
+}
+
+#filter
+{
+	display: none;
+	/*position: absolute;*/
+	width: 100%;
+	border-style: solid;
+	border-width: 0.05rem;
+	border-radius: 0rem;
+	background-color: var(--background);
+	color: black;
+	padding: 1%;
+}
+
+#submitButton
+{
+	margin-top: 0.5%;
+}
+
+.card
+{
+	display: grid;
+	grid-template-rows: 3fr 0.5fr 1fr; /* Works way better than trying to make flex expand itself */
+	border-style: solid;
+	border-width: 0.05rem; background-color: var(--topBar);
+	border-radius: 0rem;
+	
+	width: 100%; /* Expands to take up 100% of parent, which is spot in parent grid */
+}
+
+.image
+{
+	/* Colors are just for placeholder */
+	background-color: var(--topBar);
+	color: var(--white);
+	display: flex;
+	flex: 0;
+	flex-direction: column;
+	
+	text-align: center;
+	justify-content: center;
+}
+
+img
+{
+	/* size limited relative to parent/container block */
+	width: 100%;
+	height: 100%;
+}
+
+.name
+{
+	background-color: white;
+	display: flex;
+	flex: 0; /* Doesn't need to grow as it's 2 lines maximum and doesn't need much space */
+	flex-direction: column;
+	padding-left: 2.5%;
+	padding-right: 2.5%;
+	
+	text-align: center;
+	justify-content: center;
+}
+
+.tagSection /* Tags displayed in a grid so it looks nicer */
+{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr); 
+	grid-template-rows: auto;
+	row-gap: 5%;
+	column-gap: 1%;
+
+	width: 100%;
+	background-color: white;
+	padding: 5%;
+	
+	text-align: center;
+	align-content: start;
+}
+
+.tag
+{
+	margin: 0;
+	padding: 5%;
+	font-size: 0.75rem;
+	
+	border-style: solid;
+	border-width: 0.1rem;
+	border-radius: 2rem;
+	
+	width: 100%;
+	height: 100%;
+}
+
+.debuff
+{
+	color: red;
+}
+
+.buff
+{
+	color: blue;
+}
+
+.defense
+{
+	color: orange;
+}
+
+.heal
+{
+	color: green;
+}
+
+.utility
+{
+	color: #ff2eee; /*bright pink */
+}

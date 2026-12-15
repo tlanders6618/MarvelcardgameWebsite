@@ -1,0 +1,102 @@
+<!DOCTYPE html> 
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		
+		<title>Cards</title>
+		
+		<link rel="stylesheet" href="webPages/Cards.css"> <!--For some reason, won't load if I exclude folder name-->		
+	</head>
+	
+	<body>		
+		<div id="topBar">
+			<span id="title"><a id="homeLink">Game Title</a></span>			
+			<span id="topBarSpacer">
+				<audio id="music" src=<%-src%>></audio>
+				<button type="button" id="musicButton">Play Music</button>	
+				<input type="text" id="searchBar" placeholder="Search by name (press enter)">
+				<button type="button" id="filterButton">Filter</button>				
+			</span>
+		</div> 
+		<div id="filter"> 
+			<form>			
+				<label><input type="radio" name="mode" value="or" checked>OR</label>
+				<label><input type="radio" name="mode" value="and">AND</label>
+			    <fieldset>
+			        <legend>Main Roles</legend>
+			        <label><input type="checkbox" name="role" value="Tank"> Tank</label>
+			        <label><input type="checkbox" name="role" value="Support"> Support</label>
+			        <label><input type="checkbox" name="role" value="Damage"> Damage</label>
+					<label><input type="checkbox" name="role" value="Summon"> Summon</label>
+			    </fieldset>
+				<fieldset>
+			        <legend>Secondary Roles</legend>
+			        <label><input type="checkbox" name="role" value="Champion"> Champion</label>
+			        <label><input type="checkbox" name="role" value="Protector"> Protector</label>
+			        <label><input type="checkbox" name="role" value="Vanguard"> Vanguard</label>
+					<label><input type="checkbox" name="role" value="Assassin"> Assassin</label>
+					<label><input type="checkbox" name="role" value="Duelist"> Duelist</label>
+					<label><input type="checkbox" name="role" value="Finisher"> Finisher</label>
+					<label><input type="checkbox" name="role" value="Survivor"> Survivor</label>
+					<label><input type="checkbox" name="role" value="Disruptor"> Disruptor</label>
+					<label><input type="checkbox" name="role" value="Overseer"> Overseer</label>
+					<label><input type="checkbox" name="role" value="Summoner"> Summoner</label>
+					<label><input type="checkbox" name="role" value="Warden"> Warden</label>
+			    </fieldset>
+			    <fieldset>
+			        <legend>Powers</legend>
+			        <label><input type="checkbox" name="power" value="Barrier"> Barrier</label>
+			        <label><input type="checkbox" name="power" value="Bleed"> Bleed</label>
+			        <label><input type="checkbox" name="power" value="Burden"> Burden</label>
+			        <label><input type="checkbox" name="power" value="Daze"> Daze</label>
+			        <label><input type="checkbox" name="power" value="Disorient"> Disorient</label>
+			        <label><input type="checkbox" name="power" value="Evade"> Evade</label>
+			        <label><input type="checkbox" name="power" value="Intensify"> Intensify</label>
+			        <label><input type="checkbox" name="power" value="Marked"> Marked</label>
+			        <label><input type="checkbox" name="power" value="Protect"> Protect</label>
+			        <label><input type="checkbox" name="power" value="Taunt"> Taunt</label>
+			        <label><input type="checkbox" name="power" value="Tenacity"> Tenacity</label>
+			    </fieldset>
+				<button type="submit" id="submitButton" method="get">Submit</button>
+			</form>
+		</div>		
+		<div id="contentPane">			
+			<%-displayCards%>
+		</div>
+	</body>
+	<script>
+		//fix this after submitting final
+		document.getElementById("musicButton").onclick= ()=> document.getElementById("music").play();
+		
+		document.getElementById("homeLink").onclick=()=> //take user back to home page, with no filters applied
+		{			
+			let url=new URL(window.location.href);
+			url.search=""; //remove previous ? queries from url
+			window.open(url, "_self");
+		};
+		document.getElementById("filterButton").onclick=()=>
+		{			
+			let filter=document.getElementById("filter");
+			if (window.getComputedStyle(filter).display==="none")
+			{
+				filter.style.display="block";
+			}
+			else if (window.getComputedStyle(filter).display==="block")
+			{
+				filter.style.display="none";
+			}
+		};
+		
+		document.getElementById("searchBar").addEventListener("keydown", (event)=>
+		{
+			let name=document.getElementById("searchBar").value;
+			if (event.key==="Enter")
+			{
+				let url=new URL(window.location.href);
+				url.search=""; //remove previous ? queries from url; name and tags are mutually exclusive
+				window.open(url+"?name="+name, "_self");
+			}
+		});
+	</script>
+</html>
