@@ -203,8 +203,7 @@ async function main()
 	
 	handler.use("/", router);
 	
-	//comment out the below line once transitioning to Render
-	//handler.listen(portNumber); //remember localhost is http, not https
+	handler.listen(portNumber); //remember localhost is http, not https
 	//console.log("Website running."); 
 }	
 
