@@ -204,8 +204,9 @@ async function main()
 	handler.use("/", router);
 	
 	mongoose.disconnect;
-	handler.listen(portNumber); //remember localhost is http, not https
-	console.log("Website running."); 
+	//comment out the below line once transitioning to Render
+	//handler.listen(portNumber); //remember localhost is http, not https
+	//console.log("Website running."); 
 }	
 
 main();
