@@ -5,7 +5,7 @@ const path=require("path");
 const fs=require("fs");
 const mongoose=require("mongoose");
 //comment out the below line once transitioning to Render
-require("dotenv").config({ path: path.resolve(__dirname, "mongoStuff/mongo.env") });
+//require("dotenv").config({ path: path.resolve(__dirname, "mongoStuff/mongo.env") });
 const writerConnection=process.env.MONGOWRITER;
 
 async function update(versionNumber) //version number is a string
